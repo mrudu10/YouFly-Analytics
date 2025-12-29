@@ -1,5 +1,5 @@
 
-# ✈️ YouFly Analytics
+# ✈️ YouFly Analytics - Text2SQL convertor for Non-Technical Teams
 **YouFly Analytics** is an agentic AI system that converts natural-language business questions into safe, schema-compliant SQL, executes them on governed airline data, and returns transparent, trustworthy results.
 The system is designed for non-technical users (Product Managers) while maintaining enterprise-grade control through agent orchestration, guardrails, and evaluation.
 
