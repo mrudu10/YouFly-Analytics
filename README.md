@@ -7,12 +7,14 @@ The system is designed for non-technical users (Product Managers) while maintain
 Instead of waiting on data teams, PMs can ask things like:
 > “Which routes lost revenue last month?”
 > “How many passengers flew from London to New York last week?”
-
 And the system:
 1. Writes the SQL safely
 2. Runs it on the database
 3. Shows both the result *and* the SQL used
 ---
+## App Demo:
+https://drive.google.com/file/d/1Mif2ws8yTeaN4zqOoYeA7qlS0y7PghYD/view?usp=drive_link
+
 ## Sequential Orchestration on LangFlow 
 <img width="1585" height="936" alt="image" src="https://github.com/user-attachments/assets/2e66d84e-202d-4f66-b14a-beac480e3a72" />
 
@@ -131,6 +133,7 @@ Scores SQL (1–5) on:
 ## Live demo
 https://youflyanalytics.lovable.app
 ---
+
 PPT: https://docs.google.com/presentation/d/1IpwvneXVMg-eP4m2w0TsvfbrY6e6LmBS/edit?usp=sharing&ouid=117982460140620295965&rtpof=true&sd=true
 
 
