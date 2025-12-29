@@ -12,9 +12,31 @@ And the system:
 1. Writes the SQL safely
 2. Runs it on the database
 3. Shows both the result *and* the SQL used
+---
+## Sequential Orchestration on LangFlow 
+<img width="1585" height="936" alt="image" src="https://github.com/user-attachments/assets/2e66d84e-202d-4f66-b14a-beac480e3a72" />
+
 
 ---
 
+## Agentic AI Techniques Implemented
+* Few Shots Prompting - Prompt Engineering
+* API Integration (Open AI, Langflow, AstraDB)
+* Agentic Orchestration - Implicit agentic processing
+* Sequential agentic orchestration
+* Build Database pipelines and integrate.
+* Designing and implementing Agentic Guardrails with Evals framework.
+
+---
+
+## Tools used
+* LangFlow — to coordinate AI agents
+* AstraDB — database execution
+* OpenAI — language understanding
+* Lovable — user interface
+
+
+---
 ## Why did I build this?
 
 In real teams:
@@ -40,7 +62,7 @@ Key differences:
 
 ---
 
-## Guardrails
+## Designed Guardrails
 
 The system:
 
@@ -52,28 +74,9 @@ The system:
 
 This makes it suitable for **enterprise and regulated environments**.
 
----
-
-## What this project shows about me
-
-This project demonstrates that I can:
-
-* Design AI systems beyond prompts
-* Think about safety, trust, and real users
-* Build agent workflows with clear responsibilities
-* Combine product thinking with technical execution
-* Translate AI capabilities into real business value
 
 ---
-
-## Tech used
-* LangFlow — to coordinate AI agents
-* AstraDB — database execution
-* OpenAI — language understanding
-* Lovable — user interface
-
----
-# 📊 Evaluation Framework
+# 📊 Designed Evaluation Framework 
 
 ## Layer 1: Binary Gates (Must-Pass)
 ### Binary Gates
@@ -129,3 +132,6 @@ Scores SQL (1–5) on:
 https://youflyanalytics.lovable.app
 ---
 PPT: https://docs.google.com/presentation/d/1IpwvneXVMg-eP4m2w0TsvfbrY6e6LmBS/edit?usp=sharing&ouid=117982460140620295965&rtpof=true&sd=true
+
+
+
